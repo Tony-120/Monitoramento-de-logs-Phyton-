@@ -1,0 +1,5 @@
+[
+  {"id": "LOG001", "contains": "failed login attempt", "severity": "medium"},
+  {"id": "LOG002", "contains": "unauthorized access", "severity": "medium"},
+  {"id": "LOG003", "contains": "malicious activity", "severity": "medium"}
+]

@@ -1,0 +1,18 @@
+<!-- Wazuh 4.x example: check that these rule IDs are unused before installing. -->
+<group name="python_log_detector,">
+  <rule id="110101" level="5">
+    <decoded_as>json</decoded_as>
+    <field name="schema">^python-log-detector/v1$</field>
+    <field name="rule_id">^SSH001$</field>
+    <description>Python log detector: SSH authentication failure</description>
+  </rule>
+  <rule id="110102" level="10">
+    <decoded_as>json</decoded_as>
+    <field name="schema">^python-log-detector/v1$</field>
+    <field name="rule_id">^SSH002$</field>
+    <description>Python log detector: repeated SSH authentication failures</description>
+    <mitre>
+      <id>T1110</id>
+    </mitre>
+  </rule>
+</group>

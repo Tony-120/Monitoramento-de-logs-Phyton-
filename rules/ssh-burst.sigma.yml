@@ -1,0 +1,21 @@
+title: Repeated SSH Authentication Failures Detected by Python Log Detector
+id: 2632d563-41c8-4280-9448-30bf8f739319
+status: experimental
+description: Detects the SSH002 alert emitted by this project after correlated failures from one IP in one log file.
+author: Antonio Edilson
+date: 2026-12-15
+logsource:
+  product: linux
+  service: python-log-detector
+  definition: Ingest the detector's JSON Lines output; preserve schema and rule_id fields.
+detection:
+  selection:
+    schema: python-log-detector/v1
+    rule_id: SSH002
+  condition: selection
+falsepositives:
+  - Repeated mistakes by legitimate users or misconfigured automated clients
+level: high
+tags:
+  - attack.credential-access
+  - attack.t1110

@@ -1,0 +1,5 @@
+<!-- Example for a Wazuh 4.x lab; adjust the absolute path to your output. -->
+<localfile>
+  <location>/var/log/python-log-detector/alerts.jsonl</location>
+  <log_format>json</log_format>
+</localfile>
